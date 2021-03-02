@@ -3,7 +3,7 @@ package Webserver:
 
 > package config
 
-  * public class Configuration: Stores Configuration properties regarding the server. <br/>
+  * public class Configuration: Stores Configuration properties regarding the server.
 Storing whichever port the server is listening through as well as the webroot where requested files are stored.
 
 private Int port - Port being listened through.
@@ -11,16 +11,16 @@ private Int port - Port being listened through.
 private String webroot - Location where requested files are stored.
 
 
-public int getPort() -Getter for the Port 
+public int getPort() -Getter for the Port <br/>
 @returns Current Port configured
 
-public void setPort(int port) - Setter for the Port 
+public void setPort(int port) - Setter for the Port <br/>
 @param port Desired port to be listening to
 
-public String getWebroot() - Getter for the Webroot 
+public String getWebroot() - Getter for the Webroot <br/>
 @return Current Webroot location
 
-public void setWebroot(String webroot) - Setter for the Webroot 
+public void setWebroot(String webroot) - Setter for the Webroot <br/>
 @param webroot Desired location of the webroot
 
 
