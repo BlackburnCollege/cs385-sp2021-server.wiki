@@ -3,7 +3,7 @@ package Webserver:
 
 > package config
 
-  * public class Configuration: Stores Configuration properties regarding the server.
+  * public class Configuration: Stores Configuration properties regarding the server. <br/>
 Storing whichever port the server is listening through as well as the webroot where requested files are stored.
 
 private Int port - Port being listened through.
