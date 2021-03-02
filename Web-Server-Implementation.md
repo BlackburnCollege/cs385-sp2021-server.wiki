@@ -95,32 +95,32 @@ public static parse(String JsonSrc) - Parses the Json string and converts it int
 @return JsonNode to used in the Configuration class. <br/>
 @throws IOException
 
-public static <A> A FromJson(JsonNode node, Class<A> clazz) - Parses the JSON string into an Object.
-@param node The JSON source which is parsed into a JsonNode
-@param clazz The Java Object (Configuration) to parse the Json into an instance of.
-@param <A> The Generic in place of the unknown object return type as it can vary.
+public static <A> A FromJson(JsonNode node, Class<A> clazz) - Parses the JSON string into an Object. <br/>
+@param node The JSON source which is parsed into a JsonNode <br/>
+@param clazz The Java Object (Configuration) to parse the Json into an instance of. <br/>
+@param <A> The Generic in place of the unknown object return type as it can vary. <br/>
 @return Object the Json String is being converted into.
 
-public static toJson(Object obj) - Converts the Configuration Object into a JsonNode.
-@param obj The desired class to be converted to. (Configuration)
+public static toJson(Object obj) - Converts the Configuration Object into a JsonNode. <br/>
+@param obj The desired class to be converted to. (Configuration) <br/>
 @return Converted Json created from the Object Parameter.
 
-public static String stringify(JsonNode node) throws JsonProcessingException - Driver method using the GenerateJson method to create a Json String using a JsonNode or Object. This one is not pretty.
-@param node The desired JsonNode to be converted into a Json String.
-@return A Json String.
+public static String stringify(JsonNode node) throws JsonProcessingException - Driver method using the GenerateJson method to create a Json String using a JsonNode or Object. This one is not pretty. <br/>
+@param node The desired JsonNode to be converted into a Json String. <br/>
+@return A Json String. <br/>
 @throws JsonProcessingException.
 
-public static String stringifyPretty(JsonNode node) throws JsonProcessingException - Driver method using the GenerateJson method to create a Json String using a JsonNode or Object. This one specifically stringifies the object into a "pretty" structure.
-@param node The desired JsonNode to be converted into a Json String.
-@return A Json String.
+public static String stringifyPretty(JsonNode node) throws JsonProcessingException - Driver method using the GenerateJson method to create a Json String using a JsonNode or Object. This one specifically stringifies the object into a "pretty" structure. <br/>
+@param node The desired JsonNode to be converted into a Json String. <br/>
+@return A Json String. <br/>
 @throws JsonProcessingException.
 
-public static String generateJson(Object e, boolean pretty) throws JsonProcessingException - Converts JsonNode or any Object into a Json String.
-@param e The Object to be converted into a Json String.
+public static String generateJson(Object e, boolean pretty) throws JsonProcessingException - Converts JsonNode or any Object into a Json String. <br/>
+@param e The Object to be converted into a Json String. <br/>
 @param pretty Boolean stating whether or not to enable indentation
                for this generator, using a default pretty printer
-               configured for ObjectMapper.
-@return The desired Json String.
+               configured for ObjectMapper. <br/>
+@return The desired Json String. <br/>
 @throws JsonProcessingException.
 
 
