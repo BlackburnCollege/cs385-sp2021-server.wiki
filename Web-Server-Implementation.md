@@ -38,7 +38,7 @@ public ConfigurationManager() - Constructor for the ConfigurationManager Class
 
 public static ConfigurationManager getInstance() -  Checks if a Configuration Manager has been created If not, creates a new one.
 
-public void loadConfigurationFile(String filePath) -  Used to load a configuration file by the path provided using a FileReader and StringBuffer to create a Json String which is then converted into a Configuration Object that our servers
+public void loadConfigurationFile(String filePath) -  Used to load a configuration file by the path provided using a FileReader and StringBuffer to create a Json String which is then converted into a Configuration Object that our servers <br/>
 @param filePath The filepath for the configuration file.
 
 public Configuration getCurrentConfiguration() - Returns the Current loaded Configuration. Checks to see if there is a current Configuration before completing.
@@ -53,10 +53,11 @@ private Socket socket - Socket passed onto the worker thread to interact with.
 private final static Logger LOGGER - Used to print statements and log various messaged through the execution of the program.
 
 
-public ServerConnectionWorkerThread(Socket socket) - Constructor for the ServerConnectionWorkerThread class taking in the Socket the class is tasked with interacting with.
-param socket - Socket passed onto the worker thread to interact with.
+public ServerConnectionWorkerThread(Socket socket) - Constructor for the ServerConnectionWorkerThread class taking in the Socket the class is tasked with interacting with. <br/>
+param socket - Socket passed onto the worker thread to interact with. <br/>
 
-@Override
+
+@Override <br/>
 public void run() - After connecting with the user, the ServerConnectionWorkerThread runs declaring an input and output stream to use, utilizing the input stream to send the html of the webpage to the game player. 
 
 
@@ -70,11 +71,12 @@ private ServerSocket serverSocket - Creates a ServerSocket listening to the port
 
 private final static Logger LOGGER - Used to print statements and log various messaged through the execution of the program.
 
-public ServerListenerThread(int port, String webroot) throws IOExeption - Constructor for our ServerListenerThread
-@param port - The port the Server is listening to.
-@param webroot - The webroot being addressed.
+public ServerListenerThread(int port, String webroot) throws IOExeption - Constructor for our ServerListenerThread <br/>
+@param port - The port the Server is listening to. <br/>
+@param webroot - The webroot being addressed. <br/>
 
-@Override
+
+@Override <br/>
 public void run() - The Thread runs while the server is not closed and in good condition, finding the socket connection that accepted (the person searching for the page), and creates a worker page dedicated to specifically answering to the user. 
 
 
@@ -85,12 +87,12 @@ public void run() - The Thread runs while the server is not closed and in good c
 private static ObjectMapper  myObjectMapper - Provides functionality for reading and writing JSON to and from Plain Old Java Objects or to and from general-purpose JSON Tree Model, as well as related functionality for performing conversions.
 
 
-private static ObjectMapper defaultObjectMapper() - Initializes an ObjectMapper for the class to utilize, configuring  its settings to fail when receiving unknown properties. 
+private static ObjectMapper defaultObjectMapper() - Initializes an ObjectMapper for the class to utilize, configuring  its settings to fail when receiving unknown properties. <br/>
 @return The configured ObjectMapper the class will utilize.
 
-public static parse(String JsonSrc) - Parses the Json string and converts it into a JsonNode to be used in the Configuration class for the Web Server.
-@param JsonSrc The String to be converted into a Json Node.
-@return JsonNode to used in the Configuration class.
+public static parse(String JsonSrc) - Parses the Json string and converts it into a JsonNode to be used in the Configuration class for the Web Server. <br/>
+@param JsonSrc The String to be converted into a Json Node. <br/>
+@return JsonNode to used in the Configuration class. <br/>
 @throws IOException
 
 public static <A> A FromJson(JsonNode node, Class<A> clazz) - Parses the JSON string into an Object.
